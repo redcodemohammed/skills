@@ -1,9 +1,11 @@
 ---
 name: godot-systems
-description: Rules for designing and building reusable game systems in Godot 4 with GDScript. Use whenever creating, planning, refactoring or reviewing a Godot system, node, scene, component, script or Resource (health, inventory, movement, spawning, dialogue, and so on), even if the request only says "add a feature" to a Godot game.
+description: Godot version of the code-systems skill. Rules for designing and building reusable game systems in Godot 4 with GDScript. Use whenever creating, planning, refactoring or reviewing a Godot system, node, scene, component, script or Resource (health, inventory, movement, spawning, dialogue, and so on), even if the request only says "add a feature" to a Godot game.
 ---
 
 # Building Godot game systems
+
+This is the Godot version of the general [`code-systems`](../code-systems/SKILL.md) skill. It applies the same golden rule and five steps with Godot's own tools (scenes, signals, `@export`, `class_name`, Resources). Follow `code-systems` too, especially its clean code rules (clear names, one job per function, no over-engineering, errors handled instead of crashing, comments that explain why, tests for every system); where the two differ, this skill wins for Godot.
 
 ## The golden rule
 
