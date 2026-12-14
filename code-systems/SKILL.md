@@ -1,11 +1,11 @@
 ---
 name: code-systems
-description: Language-agnostic rules for designing and building reusable code systems (modules, classes, services, components, libraries) and writing them cleanly. Use whenever creating, planning, refactoring or reviewing code that should be reusable, in any language, even if the request only says "add a feature". For Godot, use godot-systems, which applies these rules to Godot.
+description: Language-agnostic rules for designing and building reusable code systems (modules, classes, services, components, libraries) and writing them cleanly. Use whenever creating, planning, refactoring or reviewing code that should be reusable, in any language, even if the request only says "add a feature". For Godot, use godot-systems; for Rust, use rust-systems. Each applies these rules to its language.
 ---
 
 # Building code systems
 
-This skill covers code only, not documentation or product design. It is the general version: language-specific skills (such as `godot-systems`) apply the same rules with their own tools and take precedence for their language.
+This skill covers code only, not documentation or product design. It is the general version: language-specific skills (such as `godot-systems` and `rust-systems`) apply the same rules with their own tools and take precedence for their language.
 
 ## The golden rule
 
